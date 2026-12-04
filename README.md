@@ -1,4 +1,4 @@
-# 18S rRNA V4 amplicon pipeline (single sample)
+# 18S rRNA V4 amplicon pipeline 
 
 Scripts used to analyse 18S rRNA V4 amplicon reads from a sample associated with the giant honey bee (*Apis dorsata*). The pipeline goes from raw paired-end reads to ASVs, taxonomy, host-filtered subsets, alpha diversity and composition plots. It then predicts functions for the fungal ASVs with PICRUSt2.
 
