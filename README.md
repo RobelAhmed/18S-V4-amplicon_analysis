@@ -29,15 +29,6 @@ raw FASTQ (R1, R2)
 | PICRUSt2 (EPA-ng 0.3.8, GAPPA 0.8.5, castor 1.8.8) | 2.6.4 |
 | R / ggplot2 | 4.5.1 / 4.0.3 |
 
-## Installation
-
-With conda (Miniconda), create the three environments that `pipeline/config.sh` expects:
-
-```bash
-conda env create --name qiime2 --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2025.7/amplicon/released/qiime2-amplicon-ubuntu-latest-conda.yml
-conda create -y -n picrust2_fungi -c conda-forge -c bioconda --strict-channel-priority picrust2=2.6.4 openpyxl
-conda create -y -n r-plots -c conda-forge r-base r-ggplot2 r-dplyr r-tidyr r-scales
-```
 
 
 
